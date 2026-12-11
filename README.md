@@ -14,6 +14,21 @@ The original program is in two parts. `AIRCRAFT` displays the title and Boeing 7
 
 The web edition preserves the original twenty menu pages, completes the missing six drawings and adds two classic British jetliners: the Vickers VC10 and de Havilland Comet. The A300/A310 page includes two reference variants. All drawings are vector polylines, not photographs. The eight new illustrations are AI-assisted schematic interpretations, not original 1985 artwork or scale engineering drawings.
 
+## Software recovery
+
+The original BBC BASIC programs, AIRCRAFT and IDENTIFIER,
+were recovered from audio cassette by converting the
+recording to WAV, converting the WAV file to UEF and
+extracting the BASIC source code using an emulator.
+
+The original recordings, UEF files and recovered source
+code are preserved in the
+[BBC BASIC archive](https://github.com/bondandpollard/bbc-basic).
+
+The Aircraft Identifier is the worked example in
+[Acorn Software Recovery and Preservation](https://github.com/bondandpollard/bbc-basic/blob/HEAD/RECOVERY.md),
+which documents the complete cassette recovery process.
+
 ## Release v1.0.0
 
 The author has visually accepted all 22 aircraft illustrations. Six reference-data corrections have been made: Boeing 757-200 cruise speed, Boeing 767-200 engine options, Trident 3B height, Tu-134A typical seating, Caravelle tail identification and standard VC10 approximate service ceiling. The original BASIC programs, all accepted artwork and navigation are unchanged. The specification figures are approximate and intended for educational recognition, not operational use. See [SOURCES.md](SOURCES.md) for the supporting references and remaining limitations.
