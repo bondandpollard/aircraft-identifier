@@ -2,6 +2,17 @@
 
 **I. Bond, 1985 — completed web restoration, 2026 (v1.0.0)**
 
+## Licence
+
+Copyright (c) 1985 Ian Bond — original BBC BASIC program and drawings.
+Copyright (c) 2026 Bond & Pollard Ltd — modern browser implementation.
+
+Released under the MIT Licence. See [LICENSE](LICENSE) for details.
+
+The licence covers the original software and illustrations, not
+third-party reference material. See [SOURCES.md](SOURCES.md)
+for reference data and acknowledgements.
+
 ## Play Online
 
 **[Play Aircraft Identifier](https://bondandpollard.github.io/aircraft-identifier/web/)**
