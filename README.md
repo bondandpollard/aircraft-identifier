@@ -17,7 +17,7 @@ for reference data and acknowledgements.
 
 **[Play Aircraft Identifier](https://bondandpollard.github.io/aircraft-identifier/web/)**
 
-The game runs directly in a modern browser once GitHub Pages is enabled. No installation is required.
+The application runs directly in a modern browser. No installation is required.
 
 Originally written in BBC BASIC for the Acorn Electron, Aircraft Identifier was designed to help the reader recognise different types of airliner. It displays a side-on vector drawing accompanied by aircraft dimensions and performance information. Written before the Web, its original specifications were assembled from the information available at the time; the exact historical reference books are unknown.
 
@@ -84,7 +84,8 @@ Regenerate the original coordinate data, if needed, using Python 3:
 python tools/recover.py
 ```
 
-The 13 tests cover the release data corrections, original coordinate continuity, title geometry, historical data preservation, all profile fields and new drawings, coordinate conversion and page validation. Browser smoke tests are optional (`tools/browser_smoke.py` uses Python Playwright and Linux Chromium). Tests check implementation and completeness, not historical accuracy of every figure. Physical device and emulator comparison remain outstanding. GitHub Pages deployment and live URL verification are not included in this release package.
+The 13 tests cover the release data corrections, original coordinate continuity, title geometry, historical data preservation, all profile fields and new drawings, coordinate conversion and page validation. Browser smoke tests are optional (`tools/browser_smoke.py` uses Python Playwright and Linux Chromium). Tests check implementation and completeness, not historical accuracy of every figure. Physical device and emulator comparison remain outstanding. 
+GitHub Pages is now enabled.
 
 ## Repository structure
 
